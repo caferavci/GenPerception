@@ -1,6 +1,6 @@
 absl-py==2.1.0
 ace_tools==0.0
-cachetools==5.5.2
+cachetools==6.2.1
 certifi==2025.1.31
 charset-normalizer==3.4.1
 colorama==0.4.6
